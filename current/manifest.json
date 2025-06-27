@@ -1,6 +1,6 @@
 {
   "homepages": [],
-  "source_base_path": "C:/a/prince-csharp-wrapper/prince-csharp-wrapper/docfx_project",
+  "source_base_path": "/home/adrian/Documents/yeslogic/prince-csharp-wrapper/docfx_project",
   "xrefmap": "xrefmap.yml",
   "files": [
     {
@@ -9,7 +9,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.Enums.AuthMethod.html",
-          "hash": "/9CCFFM/2nvN9c19JiVc+4BT63dcDTXxxUQB+Qrvm08="
+          "hash": "gYBe1a6i8eqGqihFVrY0H/vJSW94A0KB8ujROECQH/0="
         }
       },
       "is_incremental": false,
@@ -21,7 +21,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.Enums.AuthScheme.html",
-          "hash": "xnNAFxg1IaCJZIgxHYEoJ65ahBAwZL1qn2Mt5anYasA="
+          "hash": "Wis8GJqese/3YXhtUKYQ5XXgjpZRoSDhU0dPtkhKFYA="
         }
       },
       "is_incremental": false,
@@ -33,7 +33,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.Enums.InputType.html",
-          "hash": "ssERwOx3pBpEPuokyV7CABoJcvEduzgESAS5MI/+eWY="
+          "hash": "8G04etxtz25IC6axzRYK2zzY2FQW+HxahwfsLUrBUNk="
         }
       },
       "is_incremental": false,
@@ -45,7 +45,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.Enums.KeyBits.html",
-          "hash": "KWyVWxqSHzRwDBXvjUFn/tBbp+Omt3zJ6nury7aGIv0="
+          "hash": "S0V19GqyLmPits33tfiXxr/Qv7/RTB5xUq8kJZtdQ8E="
         }
       },
       "is_incremental": false,
@@ -57,7 +57,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.Enums.PdfEvent.html",
-          "hash": "PmXSi5DGtPz4SvxFScAQJKeYH4r7JTxdSCnCbT2NJ4E="
+          "hash": "PCfgzfsD/A73Qm9oeVWZ+Tbxjv23+G8loF0WDlnz6LM="
         }
       },
       "is_incremental": false,
@@ -69,7 +69,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.Enums.PdfProfile.html",
-          "hash": "gE4Xm1b4XEBA0UaHFNOPMmVXJA+yRr35ZeENAvXQ4Xs="
+          "hash": "sjMFq3ClEcMuEBN5DeisDWcvlHQUQ7Xf7IkHZZLzcU4="
         }
       },
       "is_incremental": false,
@@ -81,7 +81,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.Enums.RasterBackground.html",
-          "hash": "gV89nh/JFwXAuIg6i5gcQiSPg07Sn0WP1Icxv+HKEzs="
+          "hash": "mmbbxmBMv8nbh2eXqdvlkxYr19G5xDrq/lTbupMQxH8="
         }
       },
       "is_incremental": false,
@@ -93,7 +93,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.Enums.RasterFormat.html",
-          "hash": "eotiDvsdxw5FTWALzTZg2yy7XCclPHqU3L0JuntwUBY="
+          "hash": "DEnaCVTDCyvmyLy7bW4ZCa2pi4RUu8M5n4wFv6Ns6bc="
         }
       },
       "is_incremental": false,
@@ -105,7 +105,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.Enums.SslType.html",
-          "hash": "WSgswfBXs7V8EC1cEJBOOnWrKiKlJaibN4MjSqN3GtI="
+          "hash": "7MwRXadZOAmrOKu8+m6yybpqm6Ee302xqrLWMu5bTuw="
         }
       },
       "is_incremental": false,
@@ -117,7 +117,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.Enums.SslVersion.html",
-          "hash": "+zrCtBtR6ageAELs4xuXRojxl6uqCZp/XOHhxF7OF4A="
+          "hash": "IbC2RCh8YmkTxn0bm3teC6S9Y8crStguMlnstExP7tE="
         }
       },
       "is_incremental": false,
@@ -129,7 +129,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.Enums.html",
-          "hash": "1qr5onpbUGS9WNzs4PnfmP/VMVkBN9bZLu4UXydjvB8="
+          "hash": "+o2k5TEFO9Ga8uG+0pac1g9ZVg8OzpSZ5sjal6bKkbE="
         }
       },
       "is_incremental": false,
@@ -141,7 +141,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.Events.MessageType.html",
-          "hash": "z2ixMuBxuup7c9sCq1ARTmZJmWp19I4n28tf1bC8hIQ="
+          "hash": "EUyfI3QTIFIicn6keeNAtMk1ZoCwNc1Xxcy+z/rzGzA="
         }
       },
       "is_incremental": false,
@@ -153,7 +153,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.Events.PrinceEvents.html",
-          "hash": "nk110n3S/9KTJ30YNlZjXC8Ad8bL7V0KmpHe4UGXFYw="
+          "hash": "G40nArVtIhnqFaPd/T2NQ7De3AKZfb2Y4AM7zYiWQ9s="
         }
       },
       "is_incremental": false,
@@ -165,7 +165,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.Events.html",
-          "hash": "p5h71Qqnxi4rmOjy3keTDszsliOJJo97tbPwIEHiYYA="
+          "hash": "nssTuHCjZdx2Ubd5NoDY95xMPwbcrWGKvC6+2yoMYqQ="
         }
       },
       "is_incremental": false,
@@ -177,7 +177,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.FileAttachment.html",
-          "hash": "IFUHP2tnIFyUwPF76cz7CoZIAZhLwpscMvEQaBdJMKU="
+          "hash": "2kgXn6rFnZ0k87SpHQ5B3S+qi3LbCnkosP0aFHraTLM="
         }
       },
       "is_incremental": false,
@@ -189,7 +189,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.Prince.html",
-          "hash": "i9yUIRV0OhrPLL4UOC11UjVmppk4yPgpb/+sZ/m4ZcA="
+          "hash": "PWMcTPc77t79Elcvk85v/sKRTI/VaKnP8OGxyJOJkZ4="
         }
       },
       "is_incremental": false,
@@ -201,7 +201,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.PrinceBase.html",
-          "hash": "GaSJe3EtAWyC0+C6X4lP3753JhlbEha85/H7LhzGc9k="
+          "hash": "Zs/PfPODxPSD9VKL2lsV2CV6E7hap1kNspnJ5Z3Dvw0="
         }
       },
       "is_incremental": false,
@@ -213,7 +213,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.PrinceControl.html",
-          "hash": "EtDS8SxqDKA9r1OIdjrwNbvBT7nNMhFQoG/KBmpXoL0="
+          "hash": "HJd206J/W/62OwC2zr7RpWEidMyjWX/y/43oZXlZKWU="
         }
       },
       "is_incremental": false,
@@ -225,7 +225,7 @@
       "output": {
         ".html": {
           "relative_path": "api/PrinceXML.Wrapper.html",
-          "hash": "vblHsPPvXhUennC7akpP7r03hirTBmE/GC0j2uqcRJA="
+          "hash": "tlLT4Eimk/r4gQiTT41FDVKkXe+El8W35FoIvuS/Ul4="
         }
       },
       "is_incremental": false,
@@ -237,7 +237,7 @@
       "output": {
         ".html": {
           "relative_path": "api/toc.html",
-          "hash": "bl08Hu5FE15uz9QC3U7n+8thzfbsrex8ktnOtQfU0B4="
+          "hash": "gJ4effJ07ZFssdi8IHRDUJRCHbyrMpiK3mtb+JxQqN0="
         }
       },
       "is_incremental": false,
@@ -249,7 +249,7 @@
       "output": {
         ".html": {
           "relative_path": "index.html",
-          "hash": "TM9Bk0ZslleoGEI+qv54w1vorFAlEml7F2kxAKW8tZs="
+          "hash": "r2Kd9rzkYUyXCKReJOb7CElm4fl4ronXezNNIY6H1sY="
         }
       },
       "is_incremental": false,
@@ -264,7 +264,7 @@
       "output": {
         ".html": {
           "relative_path": "toc.html",
-          "hash": "+KdQLoz+q2wDnE/xYFtnDIoJwIhxpn0Xb3TWMpRj/3M="
+          "hash": "eNwRVWVDOTaOmJeXFXFUTls+9MxP9j1SSZbdMstJisA="
         }
       },
       "is_incremental": false,

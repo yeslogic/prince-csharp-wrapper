@@ -1,15 +1,255 @@
 {
   "homepages": [],
-  "source_base_path": "D:/a/prince-csharp-wrapper/prince-csharp-wrapper/docfx_project",
+  "source_base_path": "/home/adrian/Documents/yeslogic/prince-csharp-wrapper/docfx_project",
   "xrefmap": "xrefmap.yml",
   "files": [
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.Enums.AuthMethod.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.Enums.AuthMethod.html",
+          "hash": "gYBe1a6i8eqGqihFVrY0H/vJSW94A0KB8ujROECQH/0="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.Enums.AuthScheme.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.Enums.AuthScheme.html",
+          "hash": "Wis8GJqese/3YXhtUKYQ5XXgjpZRoSDhU0dPtkhKFYA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.Enums.InputType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.Enums.InputType.html",
+          "hash": "8G04etxtz25IC6axzRYK2zzY2FQW+HxahwfsLUrBUNk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.Enums.KeyBits.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.Enums.KeyBits.html",
+          "hash": "S0V19GqyLmPits33tfiXxr/Qv7/RTB5xUq8kJZtdQ8E="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.Enums.PdfEvent.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.Enums.PdfEvent.html",
+          "hash": "PCfgzfsD/A73Qm9oeVWZ+Tbxjv23+G8loF0WDlnz6LM="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.Enums.PdfProfile.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.Enums.PdfProfile.html",
+          "hash": "sjMFq3ClEcMuEBN5DeisDWcvlHQUQ7Xf7IkHZZLzcU4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.Enums.RasterBackground.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.Enums.RasterBackground.html",
+          "hash": "mmbbxmBMv8nbh2eXqdvlkxYr19G5xDrq/lTbupMQxH8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.Enums.RasterFormat.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.Enums.RasterFormat.html",
+          "hash": "DEnaCVTDCyvmyLy7bW4ZCa2pi4RUu8M5n4wFv6Ns6bc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.Enums.SslType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.Enums.SslType.html",
+          "hash": "7MwRXadZOAmrOKu8+m6yybpqm6Ee302xqrLWMu5bTuw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.Enums.SslVersion.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.Enums.SslVersion.html",
+          "hash": "IbC2RCh8YmkTxn0bm3teC6S9Y8crStguMlnstExP7tE="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.Enums.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.Enums.html",
+          "hash": "+o2k5TEFO9Ga8uG+0pac1g9ZVg8OzpSZ5sjal6bKkbE="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.Events.MessageType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.Events.MessageType.html",
+          "hash": "EUyfI3QTIFIicn6keeNAtMk1ZoCwNc1Xxcy+z/rzGzA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.Events.PrinceEvents.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.Events.PrinceEvents.html",
+          "hash": "G40nArVtIhnqFaPd/T2NQ7De3AKZfb2Y4AM7zYiWQ9s="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.Events.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.Events.html",
+          "hash": "nssTuHCjZdx2Ubd5NoDY95xMPwbcrWGKvC6+2yoMYqQ="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.FileAttachment.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.FileAttachment.html",
+          "hash": "2kgXn6rFnZ0k87SpHQ5B3S+qi3LbCnkosP0aFHraTLM="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.Prince.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.Prince.html",
+          "hash": "PWMcTPc77t79Elcvk85v/sKRTI/VaKnP8OGxyJOJkZ4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.PrinceBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.PrinceBase.html",
+          "hash": "Zs/PfPODxPSD9VKL2lsV2CV6E7hap1kNspnJ5Z3Dvw0="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.PrinceControl.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.PrinceControl.html",
+          "hash": "HJd206J/W/62OwC2zr7RpWEidMyjWX/y/43oZXlZKWU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/PrinceXML.Wrapper.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/PrinceXML.Wrapper.html",
+          "hash": "tlLT4Eimk/r4gQiTT41FDVKkXe+El8W35FoIvuS/Ul4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html",
+          "hash": "gJ4effJ07ZFssdi8IHRDUJRCHbyrMpiK3mtb+JxQqN0="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
     {
       "type": "Conceptual",
       "source_relative_path": "index.md",
       "output": {
         ".html": {
           "relative_path": "index.html",
-          "hash": "jcf2aJa+v0v1ci/RLBZiEzta08L16gARdyp4qQi21Xs="
+          "hash": "r2Kd9rzkYUyXCKReJOb7CElm4fl4ronXezNNIY6H1sY="
         }
       },
       "is_incremental": false,
@@ -24,7 +264,7 @@
       "output": {
         ".html": {
           "relative_path": "toc.html",
-          "hash": "3iYReHDuAOMvFz8zOk+w2ED+uK1+PAT1jSaRfp9UbFY="
+          "hash": "eNwRVWVDOTaOmJeXFXFUTls+9MxP9j1SSZbdMstJisA="
         }
       },
       "is_incremental": false,
@@ -46,6 +286,12 @@
           "can_incremental": false,
           "incrementalPhase": "build",
           "total_file_count": 1,
+          "skipped_file_count": 0
+        },
+        "ManagedReferenceDocumentProcessor": {
+          "can_incremental": false,
+          "incrementalPhase": "build",
+          "total_file_count": 19,
           "skipped_file_count": 0
         },
         "TocDocumentProcessor": {

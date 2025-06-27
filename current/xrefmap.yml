@@ -699,19 +699,6 @@ references:
   isSpec: "True"
   fullName: PrinceXML.Wrapper.Prince.CssDpi
   nameWithType: Prince.CssDpi
-- uid: PrinceXML.Wrapper.Prince.NoLocalFiles
-  name: NoLocalFiles
-  href: api/PrinceXML.Wrapper.Prince.html#PrinceXML_Wrapper_Prince_NoLocalFiles
-  commentId: P:PrinceXML.Wrapper.Prince.NoLocalFiles
-  fullName: PrinceXML.Wrapper.Prince.NoLocalFiles
-  nameWithType: Prince.NoLocalFiles
-- uid: PrinceXML.Wrapper.Prince.NoLocalFiles*
-  name: NoLocalFiles
-  href: api/PrinceXML.Wrapper.Prince.html#PrinceXML_Wrapper_Prince_NoLocalFiles_
-  commentId: Overload:PrinceXML.Wrapper.Prince.NoLocalFiles
-  isSpec: "True"
-  fullName: PrinceXML.Wrapper.Prince.NoLocalFiles
-  nameWithType: Prince.NoLocalFiles
 - uid: PrinceXML.Wrapper.Prince.NoSystemFonts
   name: NoSystemFonts
   href: api/PrinceXML.Wrapper.Prince.html#PrinceXML_Wrapper_Prince_NoSystemFonts
@@ -1620,6 +1607,19 @@ references:
   isSpec: "True"
   fullName: PrinceXML.Wrapper.PrinceBase.NoEmbedFonts
   nameWithType: PrinceBase.NoEmbedFonts
+- uid: PrinceXML.Wrapper.PrinceBase.NoLocalFiles
+  name: NoLocalFiles
+  href: api/PrinceXML.Wrapper.PrinceBase.html#PrinceXML_Wrapper_PrinceBase_NoLocalFiles
+  commentId: P:PrinceXML.Wrapper.PrinceBase.NoLocalFiles
+  fullName: PrinceXML.Wrapper.PrinceBase.NoLocalFiles
+  nameWithType: PrinceBase.NoLocalFiles
+- uid: PrinceXML.Wrapper.PrinceBase.NoLocalFiles*
+  name: NoLocalFiles
+  href: api/PrinceXML.Wrapper.PrinceBase.html#PrinceXML_Wrapper_PrinceBase_NoLocalFiles_
+  commentId: Overload:PrinceXML.Wrapper.PrinceBase.NoLocalFiles
+  isSpec: "True"
+  fullName: PrinceXML.Wrapper.PrinceBase.NoLocalFiles
+  nameWithType: PrinceBase.NoLocalFiles
 - uid: PrinceXML.Wrapper.PrinceBase.NoNetwork
   name: NoNetwork
   href: api/PrinceXML.Wrapper.PrinceBase.html#PrinceXML_Wrapper_PrinceBase_NoNetwork
